@@ -14,7 +14,7 @@
 
 <p align="center">
   <img
-    src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=22&duration=2800&pause=900&color=2563EB&center=true&vCenter=true&width=900&lines=Designing+human-centered+digital+experiences;Building+student-focused+and+education+products;Blending+UX%2C+Business+Analysis%2C+and+AI+thinking;Open+to+UX%2FUI+%2B+Product+opportunities"
+    src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=2800&pause=900&color=2563EB&center=true&vCenter=true&width=900&lines=Designing+human-centered+digital+experiences;Building+student-focused+and+education+products;Blending+UX%2C+Business+Analysis%2C+and+AI+thinking;Open+to+UX%2FUI+%2B+Product+opportunities"
     alt="Typing intro"
   />
 </p>
