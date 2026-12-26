@@ -1,0 +1,20 @@
+{
+  "user": "RealDangTan",
+  "name": "Le Dang Tan",
+  "tagline": "My skills + me = my work",
+  "timezone": "Asia/Ho_Chi_Minh",
+
+  "cards": [
+    { "skill": "Rust",       "product": "BlitzBlitz" },
+    { "skill": "LangGraph",  "product": "Happynest" },
+    { "skill": "React Flow", "product": "VersAI" },
+    { "skill": "Remotion",   "product": "Social Studio" },
+    { "skill": "Lua",        "product": "KOReader patch" }
+  ],
+
+  "commit_names": ["RealDangTan", "RealDangTanVin", "Dang Tan", "tan", "Your Name"],
+  "skip_repos": ["RealDangTan"],
+  "hide_languages": ["Jupyter Notebook"],
+
+  "show_card_from": { "streak": 3, "stars": 10, "downloads": 50 }
+}

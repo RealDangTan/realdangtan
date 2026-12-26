@@ -1,15 +1,43 @@
+<!-- Written by scripts/build.py every night. Edit README.template.md instead. -->
+
 <p align="center">
 <a href="https://github.com/RealDangTan?tab=repositories">
   <picture>
-    <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/RealDangTan/RealDangTan/main/assets/hero-dark-mobile.svg">
-    <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/RealDangTan/RealDangTan/main/assets/hero-light-mobile.svg">
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/RealDangTan/RealDangTan/main/assets/hero-dark.svg">
-    <img src="https://raw.githubusercontent.com/RealDangTan/RealDangTan/main/assets/hero-light.svg" width="100%" alt="Le Dang Tan. My skills + me = my work. An animated card table: a skill card lands on the card called me, and a product card comes out. Rust makes BlitzBlitz, LangGraph makes Happynest, React Flow makes VersAI, Remotion makes Social Studio, and Lua makes a KOReader patch.">
+    <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/RealDangTan/RealDangTan/main/assets/live/hero-dark-mobile.svg">
+    <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/RealDangTan/RealDangTan/main/assets/live/hero-light-mobile.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/RealDangTan/RealDangTan/main/assets/live/hero-dark.svg">
+    <img src="https://raw.githubusercontent.com/RealDangTan/RealDangTan/main/assets/live/hero-light.svg" width="100%" alt="Le Dang Tan. My skills + me = my work. An animated card table: a skill card lands on the card called me, and a product card comes out. Rust makes BlitzBlitz, LangGraph makes Happynest, React Flow makes VersAI, Remotion makes Social Studio, and Lua makes a KOReader patch.">
   </picture>
 </a>
 </p>
 
-I'm Tan, a final-year IT student at National Economics University in Hanoi. I design products and build them until someone else can use them. These are the ones I'd show you first.
+I'm Tan, from Hanoi. I design products and build them until someone else can use them.
+
+<br>
+
+## Right now
+
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/RealDangTan/RealDangTan/main/assets/live/activity-dark-mobile.svg">
+  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/RealDangTan/RealDangTan/main/assets/live/activity-light-mobile.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/RealDangTan/RealDangTan/main/assets/live/activity-dark.svg">
+  <img src="https://raw.githubusercontent.com/RealDangTan/RealDangTan/main/assets/live/activity-light.svg" width="100%" alt="My commits over the past months as a board of tiles, one per day, taller on busier days">
+</picture>
+
+<picture>
+  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/RealDangTan/RealDangTan/main/assets/live/habits-mobile.svg">
+  <img src="https://raw.githubusercontent.com/RealDangTan/RealDangTan/main/assets/live/habits.svg" width="100%" alt="The languages I write most, and the hours of the day I commit">
+</picture>
+
+| Last push | Project | Latest release |
+|---|---|---|
+| 26&nbsp;Dec&nbsp;2026 | **[BlitzBlitz](https://github.com/RealDangTan/BlitzBlitz)** | [v1.1.0](https://github.com/RealDangTan/BlitzBlitz/releases/latest) |
+| 3&nbsp;Dec&nbsp;2026 | **[Happynest](https://github.com/RealDangTan/Happynest)** |  |
+| 30&nbsp;Oct&nbsp;2026 | **[fides-social-studio](https://github.com/RealDangTan/fides-social-studio)** |  |
+| 10&nbsp;Sep&nbsp;2026 | **[FIDES-WOTD-template](https://github.com/RealDangTan/FIDES-WOTD-template)** |  |
+| 19&nbsp;Jun&nbsp;2026 | **[powerpoint-ai-translator](https://github.com/RealDangTan/powerpoint-ai-translator)** |  |
+
+<p align="center"><em>This part redraws itself every night from my git history. Last run: 26 Dec 2026.</em></p>
 
 <br>
 
@@ -17,22 +45,22 @@ I'm Tan, a final-year IT student at National Economics University in Hanoi. I de
 
 <kbd>me</kbd> + <kbd>Rust</kbd> + <kbd>Tauri</kbd> + <kbd>Leptos</kbd> + <kbd>SQLite</kbd>
 
-<a href="https://github.com/RealDangTan/BlitzBlitz"><img src="https://raw.githubusercontent.com/RealDangTan/RealDangTan/main/assets/blitzblitz.webp" width="100%" alt="BlitzBlitz on a computer and a phone: tasks, habits, ideas and finished work in one app"></a>
+<a href="https://github.com/RealDangTan/BlitzBlitz"><img src="https://raw.githubusercontent.com/RealDangTan/RealDangTan/main/assets/live/blitzblitz.webp" width="100%" alt="BlitzBlitz on a computer and a phone: tasks, habits, ideas and finished work in one app"></a>
 
 One small app for Windows and Android that holds what you have to do, what you do every day, what you're thinking about, and what you've already finished. There's no account, and everything stays on your own device.
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/RealDangTan/RealDangTan/main/assets/blitzblitz-note-to-task.webp" width="49%" alt="A sticky note on a board becomes a task with one click">
-  <img src="https://raw.githubusercontent.com/RealDangTan/RealDangTan/main/assets/blitzblitz-habit.webp" width="49%" alt="Holding a habit bubble until its ring fills up, which lights the way to the next habit">
+  <img src="https://raw.githubusercontent.com/RealDangTan/RealDangTan/main/assets/live/blitzblitz-note-to-task.webp" width="49%" alt="A sticky note on a board becomes a task with one click">
+  <img src="https://raw.githubusercontent.com/RealDangTan/RealDangTan/main/assets/live/blitzblitz-habit.webp" width="49%" alt="Holding a habit bubble until its ring fills up, which lights the way to the next habit">
 </p>
 
 <p align="center"><em>An idea turns into a task in one click. Hold a bubble to log today's habit.</em></p>
 
-- **About 124,000 lines of Rust**, from the XP rules to every button on screen, in an 11 MB installer.
+- **124,000 lines of Rust**, from the XP rules to every button on screen, in an installer of 11 MB.
 - **More than 900 tests** on GitHub Actions, plus robots that click through the real Windows app and wait for a reminder to ring on an Android emulator.
 - **Sync that belongs to you.** It's optional, encrypted before it leaves the device, and runs on your own free Cloudflare plan. Rename a task on one device and move its date on another while both are offline, and both changes survive.
 
-**[Get it for Windows](https://github.com/RealDangTan/BlitzBlitz/releases/latest/download/BlitzBlitz-cai-dat.exe)** &nbsp;·&nbsp; **[Get it for Android](https://github.com/RealDangTan/BlitzBlitz/releases/latest/download/BlitzBlitz.apk)** &nbsp;·&nbsp; [See how it's built](https://github.com/RealDangTan/BlitzBlitz#under-the-hood)
+**[Get 1.1.0 for Windows](https://github.com/RealDangTan/BlitzBlitz/releases/latest/download/BlitzBlitz-cai-dat.exe)** &nbsp;·&nbsp; **[Get 1.1.0 for Android](https://github.com/RealDangTan/BlitzBlitz/releases/latest/download/BlitzBlitz.apk)** &nbsp;·&nbsp; [See how it's built](https://github.com/RealDangTan/BlitzBlitz#under-the-hood)
 
 <br>
 
@@ -42,7 +70,7 @@ One small app for Windows and Android that holds what you have to do, what you d
 
 <a href="https://github.com/RealDangTan/Happynest"><img src="https://raw.githubusercontent.com/RealDangTan/RealDangTan/main/assets/happynest.webp" width="100%" alt="Happynest's landing page: a pixel-art bird in a lantern-lit nest, with the line Where feedback finds a home, insights find clarity"></a>
 
-My graduation thesis. Teams building AI products get feedback in Vietnamese, in English, and in both within one sentence, and most of it goes unread. Happynest hides the personal data, sorts feedback into topics the team has approved, groups what keeps coming up, then sends an agent to investigate and write up what it found.
+My graduation thesis at National Economics University. Teams building AI products get feedback in Vietnamese, in English, and in both within one sentence, and most of it goes unread. Happynest hides the personal data, sorts feedback into topics the team has approved, groups what keeps coming up, then sends an agent to investigate and write up what it found.
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/RealDangTan/RealDangTan/main/assets/happynest-hears.webp" width="49%" alt="Vietnamese and English comments scroll past and get labelled as bug, praise or request">
@@ -76,10 +104,10 @@ Chatting with an LLM, drawn as a map instead of one long thread. Branch off from
 ## Also on the table
 
 <p align="center">
-  <a href="https://github.com/RealDangTan/fides-social-studio"><img src="https://raw.githubusercontent.com/RealDangTan/RealDangTan/main/assets/card-studio.svg" width="24%" alt="Social Studio card"></a>
-  <a href="https://github.com/RealDangTan/FIDES-WOTD-template"><img src="https://raw.githubusercontent.com/RealDangTan/RealDangTan/main/assets/card-word.svg" width="24%" alt="Word of the Day card"></a>
-  <a href="https://github.com/RealDangTan/Koreader-Bookmark-UX-Enhancement"><img src="https://raw.githubusercontent.com/RealDangTan/RealDangTan/main/assets/card-koreader.svg" width="24%" alt="KOReader patch card"></a>
-  <a href="https://github.com/RealDangTan/powerpoint-ai-translator"><img src="https://raw.githubusercontent.com/RealDangTan/RealDangTan/main/assets/card-pptx.svg" width="24%" alt="PPTX Translator card"></a>
+  <a href="https://github.com/RealDangTan/fides-social-studio"><img src="https://raw.githubusercontent.com/RealDangTan/RealDangTan/main/assets/live/card-studio.svg" width="24%" alt="Social Studio card"></a>
+  <a href="https://github.com/RealDangTan/FIDES-WOTD-template"><img src="https://raw.githubusercontent.com/RealDangTan/RealDangTan/main/assets/live/card-word.svg" width="24%" alt="Word of the Day card"></a>
+  <a href="https://github.com/RealDangTan/Koreader-Bookmark-UX-Enhancement"><img src="https://raw.githubusercontent.com/RealDangTan/RealDangTan/main/assets/live/card-koreader.svg" width="24%" alt="KOReader patch card"></a>
+  <a href="https://github.com/RealDangTan/powerpoint-ai-translator"><img src="https://raw.githubusercontent.com/RealDangTan/RealDangTan/main/assets/live/card-pptx.svg" width="24%" alt="PPTX Translator card"></a>
 </p>
 
 - **[Social Studio](https://github.com/RealDangTan/fides-social-studio)** turns product images into short marketing videos, wide and vertical, with the soundtrack locked to a 120 BPM beat. <kbd>Remotion</kbd> <kbd>Claude Code</kbd>
@@ -91,9 +119,9 @@ Chatting with an LLM, drawn as a map instead of one long thread. Branch off from
 
 <a href="https://www.linkedin.com/in/realdangtan/">
   <picture>
-    <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/RealDangTan/RealDangTan/main/assets/footer-dark-mobile.svg">
-    <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/RealDangTan/RealDangTan/main/assets/footer-light-mobile.svg">
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/RealDangTan/RealDangTan/main/assets/footer-dark.svg">
-    <img src="https://raw.githubusercontent.com/RealDangTan/RealDangTan/main/assets/footer-light.svg" width="100%" alt="You + me = ? Say hi on LinkedIn.">
+    <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/RealDangTan/RealDangTan/main/assets/live/footer-dark-mobile.svg">
+    <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/RealDangTan/RealDangTan/main/assets/live/footer-light-mobile.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/RealDangTan/RealDangTan/main/assets/live/footer-dark.svg">
+    <img src="https://raw.githubusercontent.com/RealDangTan/RealDangTan/main/assets/live/footer-light.svg" width="100%" alt="You + me = ? Say hi on LinkedIn.">
   </picture>
 </a>
