@@ -56,8 +56,8 @@ One small app for Windows and Android that holds what you have to do, what you d
 
 <p align="center"><em>An idea turns into a task in one click. Hold a bubble to log today's habit.</em></p>
 
-- **124,000 lines of Rust**, from the XP rules to every button on screen, in an installer of 11 MB.
-- **More than 900 tests** on GitHub Actions, plus robots that click through the real Windows app and wait for a reminder to ring on an Android emulator.
+- **127,000 lines of Rust**, from the XP rules to every button on screen, in an installer of 11 MB.
+- **More than 1,000 tests** on GitHub Actions, plus robots that click through the real Windows app and wait for a reminder to ring on an Android emulator.
 - **Sync that belongs to you.** It's optional, encrypted before it leaves the device, and runs on your own free Cloudflare plan. Rename a task on one device and move its date on another while both are offline, and both changes survive.
 
 **[Get 1.1.0 for Windows](https://github.com/RealDangTan/BlitzBlitz/releases/latest/download/BlitzBlitz-cai-dat.exe)** &nbsp;·&nbsp; **[Get 1.1.0 for Android](https://github.com/RealDangTan/BlitzBlitz/releases/latest/download/BlitzBlitz.apk)** &nbsp;·&nbsp; [See how it's built](https://github.com/RealDangTan/BlitzBlitz#under-the-hood)
