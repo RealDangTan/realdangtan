@@ -29,13 +29,13 @@ I'm Tan, from Hanoi. I design products and build them until someone else can use
   <img src="https://raw.githubusercontent.com/RealDangTan/RealDangTan/main/assets/live/habits.svg" width="100%" alt="The languages I write most, and the hours of the day I commit">
 </picture>
 
-| Last push | Project | Latest release |
+| Last push | Project |
 |---|---|---|
-| 31&nbsp;Dec&nbsp;2026 | **[Blitz-Flow](https://github.com/RealDangTan/Blitz-Flow)** |  |
-| 31&nbsp;Dec&nbsp;2026 | **[BlitzBlitz](https://github.com/RealDangTan/BlitzBlitz)** | [v1.5.1](https://github.com/RealDangTan/BlitzBlitz/releases/latest) |
+| 31&nbsp;Dec&nbsp;2026 | **[Blitz-Flow](https://github.com/RealDangTan/Blitz-Flow)** |
+| 31&nbsp;Dec&nbsp;2026 | **[BlitzBlitz](https://github.com/RealDangTan/BlitzBlitz)** |
 | 3&nbsp;Dec&nbsp;2026 | **[Happynest](https://github.com/RealDangTan/Happynest)** |  |
-| 30&nbsp;Oct&nbsp;2026 | **[fides-social-studio](https://github.com/RealDangTan/fides-social-studio)** |  |
-| 10&nbsp;Sep&nbsp;2026 | **[FIDES-WOTD-template](https://github.com/RealDangTan/FIDES-WOTD-template)** |  |
+| 30&nbsp;Oct&nbsp;2026 | **[fides-social-studio](https://github.com/RealDangTan/fides-social-studio)** |
+| 10&nbsp;Sep&nbsp;2026 | **[FIDES-WOTD-template](https://github.com/RealDangTan/FIDES-WOTD-template)** |
 
 <p align="center"><em>This part redraws itself every night from my git history. Last run: 31 Dec 2026.</em></p>
 
@@ -60,7 +60,7 @@ One small app for Windows and Android that holds what you have to do, what you d
 - **More than 1,200 tests** on GitHub Actions, plus robots that click through the real Windows app and wait for a reminder to ring on an Android emulator.
 - **Sync that belongs to you.** It's optional, encrypted before it leaves the device, and runs on your own free Cloudflare plan. Rename a task on one device and move its date on another while both are offline, and both changes survive.
 
-**[Get 1.5.1 for Windows](https://github.com/RealDangTan/BlitzBlitz/releases/latest/download/BlitzBlitz-cai-dat.exe)** &nbsp;·&nbsp; **[Get 1.5.1 for Android](https://github.com/RealDangTan/BlitzBlitz/releases/latest/download/BlitzBlitz.apk)** &nbsp;·&nbsp; [See how it's built](https://github.com/RealDangTan/BlitzBlitz#under-the-hood)
+[See how it's built](https://github.com/RealDangTan/BlitzBlitz#under-the-hood)
 
 <br>
 
