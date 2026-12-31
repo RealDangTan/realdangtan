@@ -64,6 +64,14 @@ def blitz(w, h):
             '<circle cx="44" cy="43" r="1.7" fill="#fff"/><circle cx="61" cy="43" r="1.7" fill="#fff"/></g></g>')
 
 
+def flow(w, h):
+    bars = "".join(f'<rect class="wave b{i}" x="{x}" y="{y}" width="49" height="{n}" rx="18" fill="#ffe23d"/>'
+                   for i, (x, y, n) in enumerate(((79, -50, 95), (152, -145, 189), (220, -45, 190), (292, -45, 95))))
+    s = min(w, h) * .92 / 330
+    return (f'<rect width="{w}" height="{h}" fill="#0b4a3b"/><circle cx="{w * .2:.1f}" cy="{h * .16:.1f}" r="{h * .5:.1f}" fill="#12614f"/>'
+            f'<g transform="translate({w / 2:.1f} {h / 2:.1f}) scale({s:.3f}) skewX(-13.5) translate(-210 0)">{bars}</g>')
+
+
 def nest(w, h):
     s = h * .72 / 100
     dots = "".join(f'<rect x="{px * w:.1f}" y="{py * h:.1f}" width="4" height="4" fill="{c}"/>' for px, py, c in (
@@ -143,10 +151,11 @@ def number(value, unit, color):
     return art
 
 
-PRODUCTS = {"BlitzBlitz": blitz, "Happynest": nest, "VersAI": versai, "Social Studio": studio,
+PRODUCTS = {"BlitzBlitz": blitz, "BlitzFlow": flow, "Happynest": nest, "VersAI": versai, "Social Studio": studio,
             "KOReader patch": koreader, "Word of the Day": word, "PPTX Translator": pptx}
 SKILLS = {"Rust": ("#ffb48a", "rust", INK), "LangGraph": ("#a9e2c3", "langgraph", INK), "React Flow": ("#b4e2ff", "react", "#0b6fa8"),
-          "Remotion": ("#d6caff", None, "#3d2fd1"), "Lua": ("#ffcbe0", "lua", "#2c2d72")}
+          "Remotion": ("#d6caff", None, "#3d2fd1"), "Lua": ("#ffcbe0", "lua", "#2c2d72"),
+          "TinyASR": ("#ffcbe0", None, "#0b4a3b")}
 
 
 def product(name):
@@ -164,6 +173,9 @@ def skill(name):
         elif name == "Remotion":
             inner = (f'<path d="M4 4.5Q4 1.5 6.8 3L20 10.3Q22.5 12 20 13.7L6.8 21Q4 22.5 4 19.5Z" fill="{fill}"/>'
                      f'<path d="M8 8.5Q8 7 9.4 7.8L15.8 11.3Q17 12 15.8 12.7L9.4 16.2Q8 17 8 15.5Z" fill="{bg}"/>')
+        elif name == "TinyASR":
+            inner = (f'<rect x="8" y="1" width="8" height="13.5" rx="4" fill="{fill}"/>'
+                     f'<path d="M4.5 11.5a7.5 7.5 0 0 0 15 0M12 19v3.5M8 22.5h8" stroke="{fill}" stroke-width="2.4" stroke-linecap="round" fill="none"/>')
         else:
             inner = text(name[0].upper(), "title", 24, 12, 20, fill, "middle")
         return f'<rect width="{w}" height="{h}" fill="{bg}"/><g transform="translate({w / 2 - 12 * s:.1f} {h / 2 - 12 * s:.1f}) scale({s:.3f})">{inner}</g>'
@@ -195,7 +207,9 @@ def table(W, H, t):
 
 IDLE = """
 .blink{animation:bl 4.2s infinite;transform-box:fill-box;transform-origin:center}@keyframes bl{0%,93%,100%{transform:none}96%{transform:scaleY(.1)}}
-.bar{animation:ba 1s ease-in-out infinite;transform-box:fill-box;transform-origin:bottom}.b1{animation-delay:-.25s}.b2{animation-delay:-.5s}.b3{animation-delay:-.75s}@keyframes ba{0%,100%{transform:scaleY(1)}50%{transform:scaleY(.45)}}
+.bar{animation:ba 1s ease-in-out infinite;transform-box:fill-box;transform-origin:bottom}@keyframes ba{0%,100%{transform:scaleY(1)}50%{transform:scaleY(.45)}}
+.wave{animation:wa 1.6s ease-in-out infinite;transform-box:fill-box;transform-origin:center}@keyframes wa{0%,100%{transform:none}50%{transform:scaleY(.62)}}
+.b1{animation-delay:-.25s}.b2{animation-delay:-.5s}.b3{animation-delay:-.75s}
 .pulse{animation:pu 2s ease-in-out infinite;transform-box:fill-box;transform-origin:center}@keyframes pu{50%{transform:scale(1.7)}}
 .hl{animation:hl 4s -1.6s infinite;transform-box:fill-box;transform-origin:left}@keyframes hl{0%,8%{transform:scaleX(0)}28%,100%{transform:none}}
 .ribbon{animation:rb 4s -2.1s infinite;transform-box:fill-box;transform-origin:top}@keyframes rb{0%,32%{transform:scaleY(0)}42%{transform:scaleY(1.25)}48%,100%{transform:none}}

@@ -6,12 +6,12 @@
     <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/RealDangTan/RealDangTan/main/assets/live/hero-dark-mobile.svg">
     <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/RealDangTan/RealDangTan/main/assets/live/hero-light-mobile.svg">
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/RealDangTan/RealDangTan/main/assets/live/hero-dark.svg">
-    <img src="https://raw.githubusercontent.com/RealDangTan/RealDangTan/main/assets/live/hero-light.svg" width="100%" alt="Le Dang Tan. My skills + me = my work. An animated card table: a skill card lands on the card called me, and a product card comes out. Rust makes BlitzBlitz, LangGraph makes Happynest, React Flow makes VersAI, Remotion makes Social Studio, and Lua makes a KOReader patch.">
+    <img src="https://raw.githubusercontent.com/RealDangTan/RealDangTan/main/assets/live/hero-light.svg" width="100%" alt="Le Dang Tan. My skills + me = my work. An animated card table: a skill card lands on the card called me, and a product card comes out. Rust makes BlitzBlitz, TinyASR makes BlitzFlow, LangGraph makes Happynest, React Flow makes VersAI, and Remotion makes Social Studio.">
   </picture>
 </a>
 </p>
 
-I'm Tan, from Hanoi. I design products and build them until someone else can use them.
+I'm Tan, from Hanoi. I design products and build them until someone else can use them. Start with **[BlitzBlitz](https://github.com/RealDangTan/BlitzBlitz)** and **[BlitzFlow](https://github.com/RealDangTan/Blitz-Flow)**.
 
 <br>
 
@@ -30,10 +30,10 @@ I'm Tan, from Hanoi. I design products and build them until someone else can use
 </picture>
 
 | Last push | Project |
-|---|---|---|
+|---|---|
 | 31&nbsp;Dec&nbsp;2026 | **[Blitz-Flow](https://github.com/RealDangTan/Blitz-Flow)** |
 | 31&nbsp;Dec&nbsp;2026 | **[BlitzBlitz](https://github.com/RealDangTan/BlitzBlitz)** |
-| 3&nbsp;Dec&nbsp;2026 | **[Happynest](https://github.com/RealDangTan/Happynest)** |  |
+| 3&nbsp;Dec&nbsp;2026 | **[Happynest](https://github.com/RealDangTan/Happynest)** |
 | 30&nbsp;Oct&nbsp;2026 | **[fides-social-studio](https://github.com/RealDangTan/fides-social-studio)** |
 | 10&nbsp;Sep&nbsp;2026 | **[FIDES-WOTD-template](https://github.com/RealDangTan/FIDES-WOTD-template)** |
 
@@ -47,7 +47,7 @@ I'm Tan, from Hanoi. I design products and build them until someone else can use
 
 <a href="https://github.com/RealDangTan/BlitzBlitz"><img src="https://raw.githubusercontent.com/RealDangTan/RealDangTan/main/assets/live/blitzblitz.webp" width="100%" alt="BlitzBlitz on a computer and a phone: tasks, habits, ideas and finished work in one app"></a>
 
-One small app for Windows and Android that holds what you have to do, what you do every day, what you're thinking about, and what you've already finished. There's no account, and everything stays on your own device.
+One small app for Windows and Android, with macOS and Linux in beta, that holds what you have to do, what you do every day, what you're thinking about, and what you've already finished. There's no account, and everything stays on your own device.
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/RealDangTan/RealDangTan/main/assets/live/blitzblitz-note-to-task.webp" width="49%" alt="A sticky note on a board becomes a task with one click">
@@ -56,11 +56,35 @@ One small app for Windows and Android that holds what you have to do, what you d
 
 <p align="center"><em>An idea turns into a task in one click. Hold a bubble to log today's habit.</em></p>
 
-- **160,000 lines of Rust**, from the XP rules to every button on screen, in an installer of 13 MB.
+- **143,000 lines of Rust**, from the XP rules to every button on screen, in an installer of 13 MB.
 - **More than 1,200 tests** on GitHub Actions, plus robots that click through the real Windows app and wait for a reminder to ring on an Android emulator.
 - **Sync that belongs to you.** It's optional, encrypted before it leaves the device, and runs on your own free Cloudflare plan. Rename a task on one device and move its date on another while both are offline, and both changes survive.
 
 [See how it's built](https://github.com/RealDangTan/BlitzBlitz#under-the-hood)
+
+<br>
+
+## [BlitzFlow](https://github.com/RealDangTan/Blitz-Flow)
+
+<kbd>me</kbd> + <kbd>Rust</kbd> + <kbd>Tauri</kbd> + <kbd>TinyASR</kbd>
+
+<a href="https://github.com/RealDangTan/Blitz-Flow"><img src="https://raw.githubusercontent.com/RealDangTan/RealDangTan/main/assets/live/blitzflow-demo.webp" width="100%" alt="Hold Caps Lock and say: Um, let's ship it on Friday, I mean Monday. Let go, and the chat box reads: Let's ship it on Monday."></a>
+
+Talk instead of typing. Put the cursor in any text box, hold a key, speak, and let go. Your words appear right there, with the "ums" gone. It's free for Windows, Android, macOS and Linux.
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/RealDangTan/RealDangTan/main/assets/live/blitzflow-cover.webp" width="49%" alt="BlitzFlow on a computer: the listening screen and today's history">
+  <img src="https://raw.githubusercontent.com/RealDangTan/RealDangTan/main/assets/live/blitzflow-phones.webp" width="49%" alt="BlitzFlow on Android: today's history, the listening screen and statistics">
+</p>
+
+<p align="center"><em>On a computer and on Android. The demo is an illustration, and the screens show sample data.</em></p>
+
+- **Your voice never leaves the device.** Speech is recognized on your own computer or phone, so it works offline and there's no account. The AI rewrite is optional and off by default.
+- **It follows you when you change your mind.** Say "on Monday, no wait, Tuesday" and it types Tuesday. When it isn't sure, it keeps your words. Clean-up works in English and Vietnamese.
+- **74 languages**, and you download only the ones you speak.
+- **More than 5,000 lines of Rust.** Every code push builds for all four systems, then opens the real app on Windows and on an Android emulator to test it.
+
+[See how it's built](https://github.com/RealDangTan/Blitz-Flow#under-the-hood)
 
 <br>
 

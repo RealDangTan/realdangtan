@@ -125,51 +125,98 @@ def summary(repos, calendar, commits, today):
                 hours=[hours[h] for h in range(24)], place=CFG["timezone"].split("/")[-1].replace("_", " ").replace("Ho Chi Minh", "Vietnam"))
 
 
+def find(repos, name):
+    return next(r for r in repos if r["name"] == name)
+
+
+def checkout(repo, tmp):
+    """A fresh copy of a repo, and the text of its own Rust files."""
+    git("clone", "-q", "--depth", "1", repo["url"], tmp)
+    own = [f for f in Path(tmp).rglob("*.rs") if not {"gen", "vendor"} & set(f.relative_to(tmp).parts)]
+    return [f.read_text(encoding="utf-8", errors="replace") for f in own]
+
+
+def thousands(texts):
+    return f"{sum(t.count(chr(10)) for t in texts) // 1000 * 1000:,}"
+
+
 def blitzblitz(repos):
-    """Size, tests and pictures of BlitzBlitz, straight from its own repo."""
-    repo = next(r for r in repos if r["name"] == "BlitzBlitz")
-    latest = releases(repo)[0]
-    setup = max((a["size"] for a in latest["releaseAssets"]["nodes"] if a["name"].endswith("cai-dat.exe")), default=0)
+    repo = find(repos, "BlitzBlitz")
+    setup = max(a["size"] for a in releases(repo)[0]["releaseAssets"]["nodes"] if a["name"].endswith("cai-dat.exe"))
     with tempfile.TemporaryDirectory() as tmp:
-        git("clone", "-q", "--depth", "1", repo["url"], tmp)
-        rust = [f.read_text(encoding="utf-8", errors="replace") for f in Path(tmp).rglob("*.rs") if "gen" not in f.relative_to(tmp).parts]
-        pictures(Path(tmp) / "docs" / "anh")
-    lines = sum(t.count("\n") for t in rust)
+        rust = checkout(repo, tmp)
+        pictures(Path(tmp) / "docs" / "anh", {"cover.png": "blitzblitz.webp", "note-to-task.webp": "blitzblitz-note-to-task.webp", "habit.webp": "blitzblitz-habit.webp"}, ["cover.png"])
     tests = sum(len(re.findall(r"#\[(?:tokio::)?test\]", t)) for t in rust)
-    return {"bb_version": latest["tagName"].lstrip("v"), "bb_size": f"{setup / 1e6:.0f} MB", "bb_lines": f"{lines // 1000 * 1000:,}", "bb_tests": f"{tests // 100 * 100:,}"}
+    return {"bb_size": f"{setup / 1e6:.0f} MB", "bb_lines": thousands(rust), "bb_tests": f"{tests // 100 * 100:,}"}
 
 
-def pictures(source):
-    """Copies the BlitzBlitz pictures when they change. Keeps the old ones if a file was renamed."""
+def blitzflow(repos):
+    with tempfile.TemporaryDirectory() as tmp:
+        rust = checkout(find(repos, "Blitz-Flow"), tmp)
+        pictures(Path(tmp) / "docs" / "anh", {"demo.webp": "blitzflow-demo.webp", "cover.webp": "blitzflow-cover.webp", "phones.webp": "blitzflow-phones.webp"}, ["demo.webp", "cover.webp", "phones.webp"])
+        languages = re.search(r"^## (\d+) languages", (Path(tmp) / "README.md").read_text(encoding="utf-8"), re.M)[1]
+    return {"bf_lines": thousands(rust), "bf_languages": languages}
+
+
+def facts(repos):
+    """Numbers and pictures from the projects themselves. If one can't be read tonight, last night's numbers stay."""
+    note = LIVE / "facts.json"
+    known = json.loads(note.read_text()) if note.exists() else {}
+    for project in (blitzblitz, blitzflow):
+        try:
+            known.update(project(repos))
+        except Exception as e:
+            print(f"::warning::{project.__name__} kept its old numbers: {e!r}")
+    note.write_text(json.dumps(known, indent=1) + "\n")
+    return known
+
+
+def rounded(file, target):
+    """Rounds the corners, at most 1200 px wide. Works for still and moving pictures."""
+    from PIL import Image, ImageDraw
+    im = Image.open(file)
+    size = (min(im.width, 1200), round(im.height * min(1, 1200 / im.width)))
+    mask = Image.new("L", (size[0] * 2, size[1] * 2))
+    ImageDraw.Draw(mask).rounded_rectangle((0, 0, mask.width - 1, mask.height - 1), size[0] // 21, fill=255)
+    mask, frames, times = mask.resize(size, Image.LANCZOS), [], []
+    for i in range(getattr(im, "n_frames", 1)):
+        im.seek(i)
+        im.load()
+        frame = im.convert("RGB").resize(size, Image.LANCZOS)
+        frame.putalpha(mask)
+        frames.append(frame)
+        times.append(im.info.get("duration", 100))
+    if len(frames) == 1:
+        frames[0].save(target, quality=92, method=6)
+    else:
+        frames[0].save(target, save_all=True, append_images=frames[1:], duration=times, loop=0, quality=80, method=4, kmax=60)
+
+
+def pictures(source, names, to_round):
+    """Copies a project's pictures when they change. Keeps the old ones if a file was renamed."""
     note = LIVE / "sources.json"
     known = json.loads(note.read_text()) if note.exists() else {}
-    for name, target in {"cover.png": "blitzblitz.webp", "note-to-task.webp": "blitzblitz-note-to-task.webp", "habit.webp": "blitzblitz-habit.webp"}.items():
+    for name, target in names.items():
         file = source / name
         if not file.exists():
             continue
         mark = hashlib.sha256(file.read_bytes()).hexdigest()[:16]
-        if known.get(name) == mark and (LIVE / target).exists():
+        if known.get(target) == mark and (LIVE / target).exists():
             continue
-        if name.endswith(".png"):
-            from PIL import Image, ImageDraw
-            im = Image.open(file).convert("RGB")
-            mask = Image.new("L", (im.width * 2, im.height * 2))
-            ImageDraw.Draw(mask).rounded_rectangle((0, 0, mask.width - 1, mask.height - 1), im.width // 21, fill=255)
-            im.putalpha(mask.resize(im.size, Image.LANCZOS))
-            im.save(LIVE / target, quality=92, method=6)
+        if name in to_round:
+            rounded(file, LIVE / target)
         else:
             (LIVE / target).write_bytes(file.read_bytes())
-        known[name] = mark
+        known[target] = mark
     note.write_text(json.dumps(known, indent=1) + "\n")
 
 
 def recent(repos):
-    rows = ["| Last push | Project | Latest release |", "|---|---|---|"]
+    rows = ["| Last push | Project |", "|---|---|"]
     skip = {n.lower() for n in CFG["skip_repos"]}
     for r in [r for r in repos if r["name"].lower() not in skip][:5]:
         day = dt.datetime.fromisoformat(r["pushedAt"].replace("Z", "+00:00")).astimezone(ZoneInfo(CFG["timezone"]))
-        out = releases(r)
-        rows.append(f'| {day.day}&nbsp;{day:%b}&nbsp;{day:%Y} | **[{r["name"]}]({r["url"]})** | ' + (f'[{out[0]["tagName"]}]({r["url"]}/releases/latest)' if out else "") + " |")
+        rows.append(f'| {day.day}&nbsp;{day:%b}&nbsp;{day:%Y} | **[{r["name"]}]({r["url"]})** |')
     return "\n".join(rows)
 
 
@@ -188,11 +235,11 @@ def main():
         files[f"card-{name}.svg"] = draw.small(label)
     for name, content in files.items():
         (LIVE / name).write_text(content, encoding="utf-8")
-    words = {"recent": recent(repos), "updated": f"{today.day} {today:%b %Y}", **blitzblitz(repos)}
+    words = {"recent": recent(repos), "updated": f"{today.day} {today:%b %Y}", **facts(repos)}
     page = (ROOT / "README.template.md").read_text(encoding="utf-8")
     page = re.sub(r"\{\{(\w+)\}\}", lambda m: words[m[1]], page)
     (ROOT / "README.md").write_text(page, encoding="utf-8")
-    print(f'{data["total"]} {data["noun"]}, {len(repos)} repos, BlitzBlitz {words["bb_version"]}')
+    print(f'{data["total"]} {data["noun"]}, {len(repos)} repos')
 
 
 if __name__ == "__main__":

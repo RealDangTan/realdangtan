@@ -6,10 +6,10 @@
 
   "cards": [
     { "skill": "Rust",       "product": "BlitzBlitz" },
+    { "skill": "TinyASR",    "product": "BlitzFlow" },
     { "skill": "LangGraph",  "product": "Happynest" },
     { "skill": "React Flow", "product": "VersAI" },
-    { "skill": "Remotion",   "product": "Social Studio" },
-    { "skill": "Lua",        "product": "KOReader patch" }
+    { "skill": "Remotion",   "product": "Social Studio" }
   ],
 
   "commit_names": ["RealDangTan", "RealDangTanVin", "Dang Tan", "tan", "Your Name"],
