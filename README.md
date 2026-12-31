@@ -31,13 +31,13 @@ I'm Tan, from Hanoi. I design products and build them until someone else can use
 
 | Last push | Project |
 |---|---|
-| 31&nbsp;Dec&nbsp;2026 | **[Blitz-Flow](https://github.com/RealDangTan/Blitz-Flow)** |
 | 31&nbsp;Dec&nbsp;2026 | **[BlitzBlitz](https://github.com/RealDangTan/BlitzBlitz)** |
+| 31&nbsp;Dec&nbsp;2026 | **[Blitz-Flow](https://github.com/RealDangTan/Blitz-Flow)** |
 | 3&nbsp;Dec&nbsp;2026 | **[Happynest](https://github.com/RealDangTan/Happynest)** |
 | 30&nbsp;Oct&nbsp;2026 | **[fides-social-studio](https://github.com/RealDangTan/fides-social-studio)** |
 | 10&nbsp;Sep&nbsp;2026 | **[FIDES-WOTD-template](https://github.com/RealDangTan/FIDES-WOTD-template)** |
 
-<p align="center"><em>This part redraws itself every night from my git history. Last run: 31 Dec 2026.</em></p>
+<p align="center"><em>This part redraws itself every night from my git history. Last run: 1 Jan 2027.</em></p>
 
 <br>
 
@@ -82,7 +82,7 @@ Talk instead of typing. Put the cursor in any text box, hold a key, speak, and l
 - **Your voice never leaves the device.** Speech is recognized on your own computer or phone, so it works offline and there's no account. The AI rewrite is optional and off by default.
 - **It follows you when you change your mind.** Say "on Monday, no wait, Tuesday" and it types Tuesday. When it isn't sure, it keeps your words. Clean-up works in English and Vietnamese.
 - **74 languages**, and you download only the ones you speak.
-- **More than 5,000 lines of Rust.** Every code push builds for all four systems, then opens the real app on Windows and on an Android emulator to test it.
+- **More than 7,000 lines of Rust.** Every code push builds for all four systems, then opens the real app on Windows and on an Android emulator to test it.
 
 [See how it's built](https://github.com/RealDangTan/Blitz-Flow#under-the-hood)
 
