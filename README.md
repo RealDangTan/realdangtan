@@ -31,13 +31,13 @@ I'm Tan, from Hanoi. I design products and build them until someone else can use
 
 | Last push | Project |
 |---|---|
-| 31&nbsp;Dec&nbsp;2026 | **[BlitzBlitz](https://github.com/RealDangTan/BlitzBlitz)** |
-| 31&nbsp;Dec&nbsp;2026 | **[Blitz-Flow](https://github.com/RealDangTan/Blitz-Flow)** |
+| 1&nbsp;Jan&nbsp;2027 | **[BlitzBlitz](https://github.com/RealDangTan/BlitzBlitz)** |
+| 1&nbsp;Jan&nbsp;2027 | **[Blitz-Flow](https://github.com/RealDangTan/Blitz-Flow)** |
 | 3&nbsp;Dec&nbsp;2026 | **[Happynest](https://github.com/RealDangTan/Happynest)** |
 | 30&nbsp;Oct&nbsp;2026 | **[fides-social-studio](https://github.com/RealDangTan/fides-social-studio)** |
 | 10&nbsp;Sep&nbsp;2026 | **[FIDES-WOTD-template](https://github.com/RealDangTan/FIDES-WOTD-template)** |
 
-<p align="center"><em>This part redraws itself every night from my git history. Last run: 1 Jan 2027.</em></p>
+<p align="center"><em>This part redraws itself every night from my git history. Last run: 2 Jan 2027.</em></p>
 
 <br>
 
